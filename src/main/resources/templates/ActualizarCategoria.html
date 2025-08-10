@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/formularios.css/">
+    <title>Actualiza Categoria</title>
+</head>
+<body>
+
+<h1>Actualizar Categoría</h1>
+
+<form action="/actualizar/categoria" method="post">
+
+
+    <input type="hidden" name="idCategoria" value="{{ categoria.idCategoria }}">
+    <br>
+
+
+    <label for="categoria">Nombre de la Categoría:</label>
+    <input type="text" id="categoria" name="categoria" value="{{ categoria.categoria }}" required placeholder="Nombre de la categoría">
+    <br><br>
+
+
+    <label for="estado">Estado:</label>
+    <select id="estado" name="estado" required>
+        <option value="ACTIVO" >ACTIVO</option>
+        <option value="INACTIVO" >INACTIVO</option>
+    </select>
+    <br><br>
+
+
+    <input type="submit" value="Actualizar Categoría">
+</form>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/estilos.css/">
+    <title>Autores</title>
+</head>
+<body>
+<table>
+    <h1>Autores</h1>
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Nombre Completo</th>
+        <th>Acciones</th>
+
+    </tr>
+    </thead>
+    <tbody>
+    {{#autor}}
+    <tr>
+        <td>{{idAutor}}</td>
+        <td>{{nombres}} {{apelldos}}</td>
+
+        <td>
+            <a href="/editar/autor/{{idAutor}}"><button>Editar</button></a>
+            <a href="/eliminar/autor/{{idAutor}}"><button>Eliminar</button></a>
+        </td>
+    </tr>
+    {{/autor}}
+    </tbody>
+</table>
+<a href="/"><button>Inicio</button></a>
+<a href="/insertar/autor"><button>Agregar Autor</button></a>
+
+</body>
+</html>

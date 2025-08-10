@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/estilos.css/">
+    <title>Pedidos</title>
+</head>
+<body>
+<h1>Pedidos De Nuestros Clientes</h1>
+
+<table>
+  <thead>
+  <tr>
+    <th>Id</th>
+    <th>Numero Pedido</th>
+    <th>Id Cliente</th>
+    <th>Id Libro</th>
+    <th>Fecha Pedido</th>
+    <th>Cantidad</th>
+    <th>Sub total</th>
+    <th>Estado</th>
+    <th>Acciones</th>
+  </tr>
+  </thead>
+  <tbody>
+  {{#pedidoCliente}}
+  <tr>
+    <td>{{idPedido}}</td>
+    <td>{{nroPedido}}</td>
+    <td>{{idCliente}} </td>
+    <td>{{isbn}}</td>
+    <td>{{fechaPedido}}</td>
+    <td>{{cantidad}}</td>
+    <td>{{subTotal}}</td>
+    <td>{{estado}}</td>
+    <td>
+      <a href="/editar/pedidoCliente/{{idPedido}}"><button>Editar</button></a>
+      <a href="/eliminar/pedidoCliente/{{idPedido}}"><button>Eliminar</button></a>
+    </td>
+  </tr>
+  {{/pedidoCliente}}
+  </tbody>
+</table>
+<a href="/"><button>Inicio</button></a>
+
+
+
+</body>
+</html>

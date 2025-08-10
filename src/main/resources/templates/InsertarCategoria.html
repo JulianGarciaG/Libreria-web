@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Inserta Categoria</title>
+</head>
+<body>
+<h1>Formulario de Categoría</h1>
+
+<form action="/insertar/categoria" method="post">
+
+  <label for="categoria">Nombre de la Categoría:</label>
+  <input type="text" name="categoria" id="categoria" required placeholder="Ingrese el nombre de la categoría">
+  <br><br>
+
+
+  <label for="estado">Estado:</label>
+  <select id="estado" name="estado" required>
+    <option value="ACTIVO">ACTIVO</option>
+    <option value="INACTIVO">INACTIVO</option>
+  </select>
+  <br><br>
+
+
+  <input type="submit" value="Insertar Categoría">
+</form>
+
+
+</body>
+</html>

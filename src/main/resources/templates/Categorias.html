@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/estilos.css/">
+    <title>Categorias</title>
+</head>
+<body>
+<h1>Categorias</h1>
+
+<table>
+  <thead>
+  <tr>
+    <th>ID</th>
+    <th>Nombre Categoria</th>
+    <th>Estado</th>
+    <th>Acciones</th>
+  </tr>
+  </thead>
+  <tbody>
+  {{#categoria}}
+  <tr>
+    <td>{{idCategoria}}</td>
+    <td>{{categoria}}</td>
+    <td>{{estado}}</td>
+
+    <td>
+      <a href="/editar/categoria/{{idCategoria}}"><button>Editar</button></a>
+      <a href="/eliminar/categoria/{{idCategoria}}"><button>Eliminar</button></a>
+    </td>
+  </tr>
+  {{/categoria}}
+  </tbody>
+</table>
+
+<a href="/"><button>Inicio</button></a>
+<a href="/insertar/categoria"><button>Agregar Categoria</button></a>
+</body>
+</html>

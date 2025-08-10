@@ -1,0 +1,154 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f7f3e9; /* Fondo con un tono crema */
+    margin: 0;
+    padding: 0;
+    color: #4a2c2a; /* Texto en tono café oscuro */
+}
+
+h1 {
+    text-align: center;
+    color: #5c4033;
+    margin-top: 20px;
+    font-size: 2.5em;
+    text-transform: uppercase;
+}
+
+/* Table Styles */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+thead {
+    background-color: #8b5a2b; /* Café oscuro */
+    color: #fff;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+    background-color: #f4e9d8; /* Tono más claro */
+}
+
+tr:hover {
+    background-color: #e0c7ac;
+}
+
+a {
+    color: #8b5a2b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #d2691e; /* Café más vibrante */
+}
+
+/* Form Styles */
+form {
+    width: 50%;
+    margin: 30px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #5c4033;
+}
+
+input[type="text"], select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+input[type="submit"] {
+    background-color: #8b5a2b;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 1em;
+    border-radius: 4px;
+    width: 100%;
+}
+
+input[type="submit"]:hover {
+    background-color: #a0522d; /* Café más claro */
+}
+
+/* Estilo para los botones */
+button {
+    background-color: #8b5a2b; /* Café oscuro */
+    color: #fff; /* Texto blanco */
+    border: none;
+    border-radius: 4px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra ligera */
+}
+
+button:hover {
+    background-color: #a0522d; /* Café más claro */
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15); /* Sombra más pronunciada */
+}
+
+button:active {
+    background-color: #6f3e1f; /* Café más oscuro */
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.2);
+    transform: translateY(1px);
+}
+
+/* Botones dentro de enlaces */
+a button {
+    margin: 5px;
+}
+
+/* Botón en la sección de agregar o editar */
+a[href*="insertar"], a[href*="editar"], a[href*="eliminar"] button {
+    background-color: #5c4033; /* Tono más oscuro para acciones específicas */
+    color: #fff;
+}
+
+a[href*="insertar"]:hover button {
+    background-color: #8b5a2b; /* Café oscuro */
+}
+
+/* Links and Buttons */
+a.button {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #8b5a2b;
+    color: #fff;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 1em;
+}
+
+a.button:hover {
+    background-color: #a0522d;
+}
+
+
+

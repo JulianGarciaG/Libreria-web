@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+  <link rel="stylesheet" href="css/estilos.css/">
+    <title>Insertar Libro</title>
+</head>
+<body>
+<body>
+<h1>Insertar Nuevo Libro</h1>
+
+<form action="/insertar/libro" method="post">
+  <label for="titulo">Título:</label>
+  <input type="text" id="titulo" name="titulo" required placeholder="Título del libro">
+  <br>
+
+  <label for="fechaPublicacion">Fecha de publicación:</label>
+  <input type="date" id="fechaPublicacion" name="fechaPublicacion" required>
+  <br>
+
+  <label for="idCategoria">ID Categoría:</label>
+  <input type="number" id="idCategoria" name="idCategoria" required placeholder="ID de la categoría">
+  <br>
+
+  <label for="precio">Precio:</label>
+  <input type="number" id="precio" name="precio" required placeholder="Precio del libro">
+  <br>
+
+  <label for="portada">Portada</label>
+  <input type="text" id="portada" name="portada" required placeholder=" portada">
+  <br>
+
+  <label for="cantidadStock">Cantidad en stock:</label>
+  <input type="number" id="cantidadStock" name="cantidadStock" required placeholder="Cantidad disponible">
+  <br>
+
+  <label for="estado">Estado:</label>
+  <select id="estado" name="estado" required>
+    <option value="ACTIVO">ACTIVO</option>
+    <option value="INACTIVO">INACTIVO</option>
+  </select>
+  <br><br>
+
+  <input type="submit" value="Insertar Libro">
+</form>
+
+</body>
+
+</body>
+</html>

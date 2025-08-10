@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/formularios.css/">
+    <title>Actualizar Autor</title>
+</head>
+<body>
+<h1>Actualizar Autor</h1>
+
+
+<form action="/actualizar/autor" method="post">
+    <input type="number" value="{{ autor.idAutor }}" disabled>
+    <br>
+    <input type="text" name="nombres" value="{{ autor.nombres }}" required placeholder="NOMBRE">
+    <br>
+    <input type="text" name="apellidos" value="{{ autor.apelldos }}" required placeholder="APELLIDOS">
+
+    <br>
+    <input type="text" name="estado" value="{{ autor.estado }}" required placeholder="estado">
+    <br>
+    <input type="submit" value="ACTUALIZAR">
+
+</form>
+
+
+</body>
+</html>

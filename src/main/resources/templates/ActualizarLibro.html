@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/formularios.css/">
+    <title>Edita libro</title>
+</head>
+<body>
+<h1>Actualizar Libro</h1>
+
+<form action="/actualizar/libro" method="post">
+    <input type="hidden" name="id" value="{{ libro.isbn }}">
+    <br>
+
+    <label for="titulo">Título:</label>
+    <input type="text" id="titulo" name="titulo" value="{{ libro.titulo }}" required placeholder="Título del libro">
+    <br>
+
+    <label for="fechaPublicacion">Fecha de publicación:</label>
+    <input type="date" id="fechaPublicacion" name="fechaPublicacion" value="{{ libro.fechaPublicacion }}" required>
+    <br>
+
+    <label for="idCategoria">Categoría:</label>
+    <input type="number" id="idCategoria" name="idCategoria" value="{{ libro.idCategoria }}" required placeholder="ID de categoría">
+    <br>
+
+    <label for="precio">Precio:</label>
+    <input type="number" id="precio" name="precio" value="{{ libro.precio }}" required placeholder="Precio del libro">
+    <br>
+
+    <label for="cantidadStock">Cantidad en stock:</label>
+    <input type="number" id="cantidadStock" name="cantidadStock" value="{{ libro.cantidadStock }}" required placeholder="Cantidad de libros en stock">
+    <br>
+
+    <label for="estado">Estado:</label>
+    <input type="text" id="estado" name="estado" value="{{ libro.estado }}" required placeholder="Estado del libro">
+    <br>
+
+    <input type="submit" value="ACTUALIZAR">
+</form>
+
+</body>
+</html>

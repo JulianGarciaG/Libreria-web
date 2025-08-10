@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+  <link rel="stylesheet" href="css/formularios.css/">
+    <title>Actualiza tu pedido</title>
+</head>
+<body>
+<form action="/actualizar/pedidoCliente" method="post">
+
+  <input type="hidden" name="idPedido" value="{{ pedidoCliente.idPedido }}">
+  <br>
+
+  <label for="nroPedido">Número de Pedido:</label>
+  <input type="number" id="nroPedido" name="nroPedido" value="{{ pedidoCliente.nroPedido }}" required placeholder="Número del pedido">
+  <br><br>
+
+  <label for="idCliente">ID Cliente:</label>
+  <input type="number" id="idCliente" name="idCliente" value="{{ pedidoCliente.idCliente }}" required placeholder="ID del cliente">
+  <br><br>
+
+  <label for="isbn">ISBN:</label>
+  <input type="number" id="isbn" name="isbn" value="{{ pedidoCliente.isbn }}" required placeholder="ISBN del libro">
+  <br><br>
+
+  <label for="fechaPedido">Fecha del Pedido:</label>
+  <input type="date" id="fechaPedido" name="fechaPedido" value="{{ pedidoCliente.fechaPedido }}" required>
+  <br><br>
+
+  <label for="cantidad">Cantidad:</label>
+  <input type="number" id="cantidad" name="cantidad" value="{{ pedidoCliente.cantidad }}" required placeholder="Cantidad de libros">
+  <br><br>
+
+  <label for="subTotal">Sub Total:</label>
+  <input type="number" id="subTotal" name="subTotal" value="{{ pedidoCliente.subTotal }}" required placeholder="Sub total del pedido">
+  <br><br>
+
+  <label for="estado">Estado:</label>
+  <select id="estado" name="estado" required>
+    <option value="ACTIVO" >ACTIVO</option>
+    <option value="INACTIVO" >INACTIVO</option>
+  </select>
+  <br><br>
+
+  <input type="submit" value="Actualizar Pedido">
+</form>
+
+</body>
+</html>

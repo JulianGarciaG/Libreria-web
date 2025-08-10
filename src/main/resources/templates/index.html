@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="css/estilos.css/">
+  <title>Index</title>
+</head>
+<body>
+<h1>Bienvenido a la Librería</h1>
+
+
+<div>
+  <a href="cliente"><button>Nuestros Clientes</button></a>
+  <a href="pedidoCliente"><button>Hacer Pedido</button></a>
+</div>
+
+<hr>
+
+<table >
+  <thead>
+  <tr>
+    <th>isbn</th>
+    <th>titulo</th>
+    <th>fechaPublicacion</th>
+    <th>idCategoria</th>
+    <th>precio</th>
+    <th>cantidadStock</th>
+    <th>estado</th>
+    <th>Acciones</th>
+  </tr>
+  </thead>
+  <tbody>
+  {{#libro}}
+  <tr>
+    <td>{{isbn}}</td>
+    <td>{{titulo}}</td>
+    <td>{{fechaPublicacion}}</td>
+    <td>{{idCategoria}}</td>
+    <td>{{precio}}</td>
+
+    <td>{{cantidadStock}}</td>
+    <td>{{estado}}</td>
+    <td>
+      <a href="/editar/libro/{{isbn}}"><button>Editar</button></a>
+      <a href="/eliminar/libro/{{isbn}}"><button>Eliminar</button></a>
+    </td>
+  </tr>
+  {{/libro}}
+  </tbody>
+</table>
+
+
+<hr>
+
+
+<a href="/autor"><button>Autores Disponibles</button></a>
+<a href="/categoria"><button>Categorias Disponibles</button></a>
+<a href="/insertar/libro"><button>Insertar Libro</button></a>
+
+</body>
+</html>

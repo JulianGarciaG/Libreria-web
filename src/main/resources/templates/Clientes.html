@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/estilos.css/">
+    <title>Clientes</title>
+</head>
+<body>
+<h1>Clientes</h1>
+
+<table>
+    <thead>
+    <tr>
+        <th>Id</th>
+        <th>Identificacion</th>
+        <th>Nombre Completo</th>
+        <th>Telefono</th>
+        <th>Direccion</th>
+        <th>Correo</th>
+        <th>estado</th>
+    </tr>
+    </thead>
+    <tbody>
+    {{#cliente}}
+    <tr>
+        <td>{{idCliente}}</td>
+        <td>{{identificacion}}</td>
+        <td>{{nombres}} {{apellidos}}</td>
+        <td>{{telefono}}</td>
+        <td>{{direccion}}</td>
+        <td>{{correo}}</td>
+        <td>{{estado}}</td>
+        <td>
+            <a href="/editar/cliente/{{idCliente}}"><button>Editar</button></a>
+            <a href="/eliminar/cliente/{{idCliente}}"><button>Eliminar</button></a>
+        </td>
+    </tr>
+    {{/cliente}}
+    </tbody>
+</table>
+<a href="/"><button>Inicio</button></a>
+<a href="/insertar/cliente"><button>Registrarse Como cliente</button></a>
+
+</body>
+</html>

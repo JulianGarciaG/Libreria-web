@@ -1,0 +1,80 @@
+
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f7f3e9; /* Fondo crema */
+    margin: 0;
+    padding: 0;
+    color: #4a2c2a; /* Texto en tono café oscuro */
+}
+
+h1 {
+    text-align: center;
+    color: #5c4033;
+    margin-top: 20px;
+    font-size: 2.5em;
+    text-transform: uppercase;
+}
+
+/* Form Styles */
+form {
+    width: 50%;
+    margin: 30px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #5c4033;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="hidden"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+input[type="submit"] {
+    background-color: #8b5a2b; /* Café oscuro */
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 1em;
+    border-radius: 4px;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #a0522d; /* Café más claro */
+}
+
+input[type="text"]::placeholder,
+input[type="email"]::placeholder {
+    color: #aaa; /* Texto guía más claro */
+    font-style: italic;
+}
+
+/* Responsive Form */
+@media (max-width: 768px) {
+    form {
+        width: 90%;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/estilos.css/">
+    <title>Insertar autor</title>
+</head>
+<body>
+  <form action="/insertar/autor" method="post">
+    <label for="nombres">Nombres:</label>
+    <br>
+    <input type="text" name="nombres" id="nombres" required placeholder="Nombres">
+    <br>
+    <label for="apelldos">Apellidos:</label>
+    <br>
+    <input type="text" name="apelldos" id="apelldos" required placeholder="Apelldos">
+    <br>
+    <label for="estado">Estado:</label>
+    <br>
+    <select name="estado" id="estado">
+      <option value="ACTIVO" selected>ACTIVO</option>
+      <option value="INACTIVO">INACTIVO</option>
+    </select>
+    <br>
+    <input type="submit" value="INSERTAR">
+  </form>
+
+</body>
+</html>
